@@ -1,5 +1,3 @@
-# StreamTicker version history
-
 Version 3.0.0 (6/24/2024)
 ----------------------------
 Added support for continuous streaming of messages from a text file
