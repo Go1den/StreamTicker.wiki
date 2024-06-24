@@ -1,4 +1,11 @@
 StreamTicker version history
+
+Version 3.0.0 (6/24/2024)
+----------------------------
+Added support for continuous streaming of messages from a text file
+* Every line in the chosen file is treated as a separate message
+* The message template in the Settings menu will be applied to each message
+* The file is scanned every time the current set of messages has been displayed, or when settings are updated
  
 Version 2.0.8 (5/20/2021)
 ----------------------------
