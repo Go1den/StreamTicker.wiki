@@ -5,7 +5,7 @@ Version 3.0.0 (6/24/2024)
   * The message template in the Settings menu will be applied to each message
   * The file is scanned every time the current set of messages has been displayed, or when settings are updated
 
-*The default animations are now "Slide Up" for arriving messages and "Slide Down" for departing messages.
+* The default animations are now "Slide Up" for arriving messages and "Slide Down" for departing messages.
  
 Version 2.0.8 (5/20/2021)
 ----------------------------
