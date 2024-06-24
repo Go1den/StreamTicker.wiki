@@ -11,12 +11,12 @@ Version 2.0.8 (5/20/2021)
 ----------------------------
 StreamTicker now automatically checks for updates when you start the program. If an update exists, it will direct you to run an update script included in your StreamTicker directory. The script is designed to automatically replace the files related to code changes while keeping your images, messages, and settings in tact.
  
-Other changes include:
--Right-click menu now contains quick links to discussion forums and feedback
--Fixed a bug where it was possible to open the right-click menu while other windows should have had priority still
--Some field labels on the settings menu were changed to make it more obvious what each setting does
--Overrides will now only store in your .stm files if something is actually being overridden.
--Added UTF-8 support
+Other changes:
+* Right-click menu now contains quick links to discussion forums and feedback
+* Fixed a bug where it was possible to open the right-click menu while other windows should have had priority still
+* Some field labels on the settings menu were changed to make it more obvious what each setting does
+* Overrides will now only store in your .stm files if something is actually being overridden.
+* Added UTF-8 support
  
 Version 2.0.7 (5/5/2021)
 ----------------------------
